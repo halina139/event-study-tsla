@@ -86,7 +86,7 @@ pip install -r requirements.txt
 3. Open the notebook:
 
 ```bash
-jupyter notebook trump-musk-tesla.ipynb
+jupyter notebook event-study-tesla.ipynb
 ``` 
 4. Run the cells in order or run all.
     - When prompted, select a benchmark index (1 for S&P500 or 2 for NASDAQ)
