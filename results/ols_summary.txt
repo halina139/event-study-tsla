@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   TSLA   R-squared:                       0.022
+Model:                            OLS   Adj. R-squared:                  0.012
+Method:                 Least Squares   F-statistic:                     2.269
+Date:                Fri, 03 Oct 2025   Prob (F-statistic):              0.135
+Time:                        09:44:20   Log-Likelihood:                 184.06
+No. Observations:                 104   AIC:                            -364.1
+Df Residuals:                     102   BIC:                            -358.8
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0040      0.004      0.963      0.338      -0.004       0.012
+NASDAQ         0.5901      0.392      1.506      0.135      -0.187       1.367
+==============================================================================
+Omnibus:                       38.929   Durbin-Watson:                   1.928
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              229.966
+Skew:                           0.992   Prob(JB):                     1.16e-50
+Kurtosis:                      10.010   Cond. No.                         96.0
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
